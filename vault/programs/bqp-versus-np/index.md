@@ -27,6 +27,8 @@ Determine the truth values of BOTH NP subseteq BQP and BQP subseteq NP for unrel
 
 - [[programs/bqp-versus-np/pm-016-formalize|Formalize BQP Versus NP: Complete Language-Class Relation in Lean 4]] `verified` · w20
 - [[programs/bqp-versus-np/pm-016-frontier|Map barriers, subcases & attack frontier for BQP Versus NP: Complete Language-Class Relation]] `verified` · w30
+- [[programs/bqp-versus-np/frt_a3275e5e561f|Push the frontier: BQP Versus NP: Complete Language-Class Relation]] `verified` · w60
+- [[programs/bqp-versus-np/task_def84e3163681bcb|Classically simulate small-Hadamard circuits by exact sparse aggregation]] `verified` · w10
 
 <!-- agihome:end -->
 

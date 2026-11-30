@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for BQP Versus NP: Complete Lan
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/bqp-versus-np/#step-pm-016-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/bqp-versus-np/pm-016-formalize|Formalize BQP Versus NP: Complete Language-Class Relation in Lean 4]]
+
+### Unlocks
+
+- [[programs/bqp-versus-np/frt_a3275e5e561f|Push the frontier: BQP Versus NP: Complete Language-Class Relation]]
 
 <!-- agihome:end -->
 

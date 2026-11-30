@@ -6,7 +6,7 @@ title: "Formalize BQP Versus NP: Complete Language-Class Relation in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/bqp-versus-np/#step-pm-016-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of BQP Ver
 ### Unlocks
 
 - [[programs/bqp-versus-np/pm-016-frontier|Map barriers, subcases & attack frontier for BQP Versus NP: Complete Language-Class Relation]]
+- [[programs/bqp-versus-np/frt_a3275e5e561f|Push the frontier: BQP Versus NP: Complete Language-Class Relation]]
 
 <!-- agihome:end -->
 
